@@ -4,6 +4,6 @@ A small cube for my desk. I turn it so one face is on top: Study, Homework, Brea
 
 Parts: ESP32, MPU6050, one WS2812 LED and a buzzer. Powered over USB.
 
-Built with PlatformIO.
+Built with MicroPython.
 
 In progress: milestone 1 (read the sensor and print which face is up).

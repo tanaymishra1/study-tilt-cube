@@ -6,4 +6,4 @@ Parts: ESP32, MPU6050, one WS2812 LED and a buzzer. Powered over USB.
 
 Built with MicroPython.
 
-In progress: milestone 1 (read the sensor and print which face is up).
+Paused (December 2026) at milestone 1: read the sensor and print which face is up. I'm focusing on another project right now and plan to come back to this one.
